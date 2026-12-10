@@ -104,6 +104,7 @@ export const PUBLIC_NAMES = [
 	"linux-node",
 	"liquid-ai",
 	"litellm",
+	"llama-app",
 	"llama-cpp",
 	"llm-task",
 	"lmstudio",
