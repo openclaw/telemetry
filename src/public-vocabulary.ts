@@ -107,6 +107,7 @@ export const PUBLIC_NAMES = [
 	"llama-app",
 	"llama-cpp",
 	"llm-task",
+	"llmman",
 	"lmstudio",
 	"lobster",
 	"logbook",
