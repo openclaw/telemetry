@@ -3,6 +3,7 @@
 export const PUBLIC_NAMES = [
 	"a2a",
 	"abliteration",
+	"acp-antigravity",
 	"acpx",
 	"active-memory",
 	"admin-http-rpc",
