@@ -184,6 +184,7 @@ export const PUBLIC_NAMES = [
 	"slack",
 	"slack-huddles",
 	"sms",
+	"stencil",
 	"stepfun",
 	"stepfun-plan",
 	"subq",
